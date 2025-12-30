@@ -1,0 +1,14 @@
+{
+  "name": "termux-wa-full-bot",
+  "version": "1.0.0",
+  "description": "Full-featured WhatsApp Termux Admin Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "chalk": "^4.1.2",
+    "pino": "^8.0.0"
+  }
+}
